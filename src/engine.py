@@ -69,7 +69,7 @@ def place(ob,p): # phi -> rotation about Y: z -> (-sin,0,cos)
     ob.rotation_euler=(0,-rad(p),0)
 def pol(p,r): return Vector((-r*sin(rad(p))*S,0,r*cos(rad(p))*S))
 # cylinder barrel + head, rear half kept, cut face painted
-SPH=15.36;SR=3.31;TILT=27
+SPH=15.36;SR=3.31;TILT=27   # ESTIMATE combustion dome and valve angle
 barrel=[(2.875,8.5),(3.06,8.5),(3.06,10.15),(3.62,10.15),(3.62,10.5),(3.08,10.5)]
 h=11.0
 while h<16.1: barrel+=[(3.08,h),(3.75,h+.03),(3.75,h+.10),(3.08,h+.13)]; h+=.36
@@ -177,7 +177,7 @@ for j in range(1,10):
     bm=bmesh.new(); ycyl(bm,0,0,.46,-.62,2.45,0,.24); pins[j]=obj(f"piston pin {j}",bm,[STEEL])
 # valves, springs, rockers, pushrods, tappets
 VAL={};ROCK={};PUSH={};TAP={};SPR={}
-CAMR=6.35;DEL=8.0
+CAMR=6.35;DEL=8.0   # ESTIMATE cam ring base radius and tappet offset
 for j in range(1,10):
     for t,s in(("in",1),("ex",-1)):
         bm=bmesh.new(); lathe(bm,[(.0001,0),(1.22,0),(1.3,.08),(1.3,.14),(.55,.42),(.2,.85),(.19,5.35),(.0001,5.35)],seg=40,mi=0)

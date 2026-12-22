@@ -67,13 +67,13 @@ The last script breaks the engine on purpose, to show that the collision test do
 | Cam at 1/8 crank speed, opposite direction | Outer shapes, simplified |
 | Firing order | |
 
-This is a working model, not a replica. Do not use it for maintenance or manufacturing. If you have the overhaul manual (P/N 123440), corrections are very welcome: the estimates are marked `ESTIMATE` in [`src/kinematics.py`](src/kinematics.py).
+This is a working model, not a replica. Do not use it for maintenance or manufacturing. If you have the overhaul manual (P/N 123440), corrections are very welcome: the estimates are marked `ESTIMATE` in [`src/kinematics.py`](src/kinematics.py) and [`src/engine.py`](src/engine.py).
 
 ## Files
 
 | File | What it does |
 |---|---|
-| `src/kinematics.py` | The math. Every dimension lives here |
+| `src/kinematics.py` | The math: bore, stroke, rods, timing and firing order |
 | `src/engine.py` | Core parts, materials and `pose(theta)` |
 | `src/exterior.py` | Nose case, front cylinder halves, propeller, blower |
 | `src/film.py` | Shots, camera, lighting, explode and close animation |
